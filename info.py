@@ -14,7 +14,7 @@ def is_enabled(value, default):
 SESSION = environ.get('SESSION', 'Media_search')
 API_ID = int(environ.get('API_ID', '35493276'))
 API_HASH = environ.get('API_HASH', '4b6b15c5aa8546bf3b9d5c6f2ddf724d')
-BOT_TOKEN = environ.get('BOT_TOKEN', ""8565552947:AAFfruzlvyBqgjtY5OHol7tKM9F1Z1ZvJxk")
+BOT_TOKEN = environ.get('BOT_TOKEN', "8565552947:AAFfruzlvyBqgjtY5OHol7tKM9F1Z1ZvJxk")
 
 #Port
 PORT = environ.get("PORT", "8080")
